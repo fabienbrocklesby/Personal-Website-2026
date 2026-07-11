@@ -344,6 +344,13 @@ textarea {
   text-wrap: pretty;
 }
 
+.body-text a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-decoration-color: var(--color-text-tertiary);
+  text-underline-offset: 0.15em;
+}
+
 /* --- Official bio --- */
 .bio-text {
   font-size: var(--text-sm);
@@ -378,11 +385,23 @@ textarea {
 }
 
 .focus-list li::before {
-  content: "–";
+  content: "-";
   position: absolute;
   left: 0;
   color: var(--color-text-tertiary);
   font-size: var(--text-sm);
+}
+
+/* --- Industries --- */
+.industries {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.industries .body-text strong {
+  color: var(--color-text);
+  font-weight: var(--weight-semibold);
 }
 
 /* =============================================================

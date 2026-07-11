@@ -13,63 +13,80 @@ Age: 18 (as of 2026)
 Primary role: Founder of Light Lane
 
 Primary positioning:
-Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company that delivers complete laser production systems to industrial operations: hardware, software, training, workflow design, and finance.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company replacing labels and inkjet coding with laser marking: product identity and traceability marked permanently onto products and cartons at line speed.
 
 Location context:
 Nelson, New Zealand
 
 Website purpose:
-This website is the official personal site of Fabien Brocklesby. Its job is to clearly explain who he is, what Light Lane is, the scale it operates at, why he started it, and where to find his official links.
+This website is the official personal site of Fabien Brocklesby. Its job is to clearly explain who he is, the big idea behind Light Lane, the industries it serves, the scale it operates at, and where to find his official links.
 
 Important:
 - Do not position Fabien as a freelancer
 - Do not use "available for hire" language
 - Do not make the site feel like a portfolio marketplace profile
 - The site should feel like the official founder identity layer around Light Lane
-- Do not frame Light Lane as only a software product: software is one layer of a complete production system
+- Lead with the big idea (replace labels and inkjet with lasers), not with a product list
+- Do not frame Light Lane as only a software product: the software came first, but the deal is the full system
 - State scale plainly as facts, never as hype
 - Never name clients in unsigned deals
-- Never state a personal net worth figure; the scale marker is the active deal pipeline
 - Publish the pipeline total only; never call out a single deal's value (decided July 2026 to protect live negotiations)
+- Never state a personal net worth figure; the scale marker is the active deal pipeline
+- Performance claims stay honest: "built to mark on the fly at full line speed" (design intent), "hundreds of packs a minute" (feasible), no unproven guarantees
+
+## The big idea
+
+Nearly everything that leaves a factory gets its identity from ink or a sticker: a barcode, a batch code, a grade stamp, a brand. Traceability is how industry proves what a product is, where it came from, and where it is going, and today that job belongs to inkjet coders and printed labels: printers to maintain, consumables to buy forever, and marks that fail on wet, frozen, or rough surfaces.
+
+A laser marks the same barcodes, batch data, and branding permanently into the surface at full line speed, with zero consumables. Light Lane built the software that makes this practical on real production lines, then kept finding industries where it changes the economics. The timing matters: export markets are moving to 2D barcodes, so much of industry has to rebuild how it marks product anyway.
+
+Origin story (user-stated, July 2026): the software came first; once it worked, the industrial applications kept showing up.
+
+## Industries and use cases
+
+- Timber: grade stamps, brand marks, and treatment warnings, printed today by inkjet on rough, wet boards. Systems built to mark all of it on the fly at full line speed, sharper and permanent, with traceability codes as the next phase.
+- Seafood and food processing: frozen and chilled cartons are where ink and labels give up (frost, condensation, cold storage). A laser marks barcodes, batch data, and branding straight onto the carton, food-safe and permanent, at hundreds of packs a minute.
+- Manufacturing and engineering: marking lasers integrated into cutting machines and production cells, so parts carry serial numbers, batch codes, and compliance marks applied in-process with data pulled from the customer's own systems.
+- And beyond: meat, produce, packaging, print.
 
 ## Scale facts (as of July 2026)
 
 These are the load-bearing numbers. Keep them date-stamped and update them when deals close or the pipeline changes materially.
 
 - More than NZ$140 million in active enterprise deals in negotiation
-- Active deals across timber processing, marine manufacturing, and food traceability
 - Deals range from single marking systems to multi-site rollouts
 - A growing sales and delivery team based in New Zealand
 
 ## Short summary
 
-Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane delivers complete laser production systems to industrial operations: the hardware, the software that runs it, operator training, workflow design, and a finance pathway. As of July 2026 the company has more than NZ$140 million in active enterprise deals.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane replaces labels and inkjet coding with permanent laser marking for product identity and traceability, delivering complete systems (hardware, software, integration, training, workflow, financing) for industrial customers in timber, seafood and food processing, and general manufacturing. As of July 2026 the company has more than NZ$140 million in active enterprise deals.
 
 ## Founder story
 
-Fabien started Light Lane after seeing that the laser industry had plenty of good hardware and almost no complete systems. Businesses were buying machines with no workflow, no training, and no path to profitable production, and they were left to bridge that gap on their own.
+Fabien built Light Lane's laser software first. Once it worked, the applications kept showing up: every product that carries a printed label or an ink code is a candidate for a laser instead.
 
-Light Lane closes that gap by selling working production systems, not boxes. One partner takes a customer from first conversation to profitable production.
+Light Lane sells working production systems, not boxes. One partner takes a customer from first conversation to profitable production.
 
 ## What Light Lane is
 
-Light Lane delivers complete laser production systems to industrial operations.
+Light Lane replaces inkjet coders and printed labels with laser marking, delivered as a complete system.
 
 A deal covers:
-- laser hardware, supplied and installed
-- the software that runs it
-- operator training
-- workflow design on the customer's production floor
-- a finance pathway that makes adoption stack up commercially
+- laser hardware, supplied, installed, and integrated into the line
+- the software that drives the laser from the customer's own production data
+- line, PLC, and ERP integration
+- operator training and workflow design
+- a financing pathway that makes adoption stack up commercially
 
-Customers are industrial operations in timber processing, marine manufacturing, and food traceability.
+Customers are industrial operations in timber, seafood and food processing, and general manufacturing, with more sectors emerging.
 
 ## Current focus
 
 Fabien is currently focused on:
 - closing and delivering Light Lane's active enterprise deals
+- live on-site demonstrations with enterprise customers
 - growing the sales and delivery team
-- the software infrastructure that runs the business: CRM, automation, internal tooling
+- the software platform and the systems that run the business
 
 Alongside Light Lane, Fabien operates a portfolio of e-commerce stores.
 
@@ -119,9 +136,10 @@ This is the main identity and SEO page.
 
 It should answer:
 - who Fabien Brocklesby is
-- what Light Lane is and what a deal includes
+- the big idea: replacing labels and inkjet with laser marking
+- which industries, and the use case in each
+- what a Light Lane deal includes
 - the scale it operates at
-- why he started it
 - what he is focused on now
 
 ### /links purpose
@@ -141,31 +159,44 @@ It should include:
 ### Hero
 Fabien Brocklesby
 Founder of Light Lane
-Complete laser production systems for industry: hardware, software, training, and workflow
+Replacing labels and inkjet with laser marking, straight onto the product
 
 ### Intro
-I'm Fabien Brocklesby. I founded Light Lane to change how industry puts laser technology to work.
+I'm Fabien Brocklesby. I founded Light Lane to replace labels and inkjet with lasers.
 
-Light Lane delivers complete laser production systems to industrial operations: the machines, the software that runs them, operator training, workflow design on the customer's floor, and the finance pathway to make it all stack up. I started it because the industry had plenty of good hardware and almost no complete systems, and businesses were left to bridge that gap on their own.
+Nearly everything that leaves a factory gets its identity from ink or a sticker: a barcode, a batch code, a grade stamp, a brand. Light Lane marks all of that straight onto the product with a laser instead. We built the software first, and once it worked, the applications kept showing up.
 
-### What Light Lane is section
-Light Lane sells working production systems, not boxes. A deal covers the laser hardware, the software, operator training, workflow design, and financing, so a customer goes from first conversation to profitable production with one partner. Active deals today span timber processing, marine manufacturing, and food traceability, from single marking systems to multi-site rollouts.
+### The Idea section
+Traceability is how industry proves what a product is, where it came from, and where it is going. Today that job belongs to inkjet coders and printed labels: printers to maintain, consumables to buy forever, and marks that fail on wet, frozen, or rough surfaces. A laser marks the same barcodes, batch data, and branding permanently into the surface at full line speed, with zero consumables. The timing matters too: export markets are moving to 2D barcodes, so much of industry has to rebuild how it marks product anyway. We think the answer is a laser, driven by good software.
 
-- Complete laser production systems: hardware, software, training, workflow, finance
-- Industrial accounts in timber processing, marine manufacturing, and food traceability
+### Industries section
+Timber. Structural timber carries grade stamps, brand marks, and treatment warnings, printed today by inkjet on rough, wet boards. Our systems are built to mark all of it on the fly at full line speed, sharper and permanent, with traceability codes next.
+
+Seafood and food processing. Frozen and chilled cartons are where ink and labels give up: frost, condensation, and cold storage beat them. A laser marks barcodes, batch data, and branding straight onto the carton, food-safe and permanent, at hundreds of packs a minute.
+
+Manufacturing and engineering. Cut parts need serial numbers, batch codes, and compliance marks. Our systems integrate marking lasers into cutting machines and production cells, so parts can be marked in-process with data pulled straight from the customer's own systems.
+
+And beyond. Meat, produce, packaging, print: anywhere a printed label or an ink code is the only thing saying what a product is, a laser can say it better.
+
+### Light Lane section
+Light Lane delivers the whole system, not a box. A deal covers the laser hardware, the software that drives it from the customer's own production data, integration with the line and ERP, operator training, workflow design, and financing. One partner from first conversation to profitable production. More at lightlane.app.
+
+- Software that drives lasers from real production data
+- Hardware supplied, installed, and integrated into the line
+- Training, workflow design, and financing in the same deal
 - More than NZ$140 million in active enterprise deals in negotiation
-- A long-term goal: set the standard for how industry adopts laser technology
 
 ### Current focus section
 - Closing and delivering Light Lane's active enterprise deals
+- Live on-site demonstrations with enterprise customers
 - Growing the sales and delivery team
-- The software that runs the business: CRM, automation, internal tooling
+- The software platform, and the systems that run the business
 
 ### Official bio, short
-Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company that delivers complete laser production systems (hardware, software, training, workflow design, and finance) to industrial operations, with more than NZ$140 million in active enterprise deals as of July 2026.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company replacing labels and inkjet coding with permanent laser marking for product identity and traceability, with more than NZ$140 million in active enterprise deals as of July 2026.
 
 ### Official bio, longer
-Fabien Brocklesby is an 18-year-old founder from Nelson, New Zealand, and the founder of Light Lane. Light Lane delivers complete laser production systems to industrial operations: hardware, software, operator training, workflow design, and financing. As of July 2026 the company has more than NZ$140 million in active enterprise deals across timber processing, marine manufacturing, and food traceability. Alongside Light Lane, Fabien builds the software infrastructure that runs the business and operates a portfolio of e-commerce stores.
+Fabien Brocklesby is an 18-year-old founder from Nelson, New Zealand, and the founder of Light Lane. Light Lane replaces labels and inkjet coding with laser marking: product identity and traceability, marked permanently onto products and cartons at line speed. Fabien built the laser software first; the industrial applications grew from there. Today the company delivers complete systems (hardware, software, line and ERP integration, training, workflow, and financing) for industrial customers in timber, seafood and food processing, and general manufacturing, and as of July 2026 has more than NZ$140 million in active enterprise deals.
 
 ## Suggested /links page content
 
@@ -206,10 +237,15 @@ Important phrases the site should naturally support:
 - Fabien Brocklesby Nelson
 - Fabien Brocklesby net worth
 - Fabien Brocklesby young founder
-- Light Lane laser production systems
-- Light Lane New Zealand
-- laser production systems New Zealand
-- industrial laser systems New Zealand
+- Light Lane laser marking
+- Light Lane traceability
+- laser marking instead of inkjet
+- laser marking vs labels
+- laser marking timber
+- laser marking frozen cartons
+- laser marking food packaging
+- industrial laser traceability New Zealand
+- GS1 2D barcode marking
 
 ## Structured data facts
 
@@ -217,16 +253,16 @@ Person name: Fabien Brocklesby
 Job title: Founder
 Works for: Light Lane
 Location context: Nelson, New Zealand
-Knows about: laser production systems, industrial laser cutting and marking, laser software, production workflow design, industrial technology adoption
+Knows about: industrial laser marking and coding, product traceability, replacing inkjet coders and labels with laser marking, laser production systems, laser software, GS1 2D barcodes
 Main entity of page: Fabien Brocklesby
 Associated organization: Light Lane
 
 Organization positioning:
-Light Lane is a New Zealand company founded by Fabien Brocklesby. It delivers complete laser production systems to industrial operations: laser hardware, software, operator training, workflow design, and finance pathways. As of July 2026 it has more than NZ$140 million in active enterprise deals across timber processing, marine manufacturing, and food traceability.
+Light Lane is a New Zealand company founded by Fabien Brocklesby. It replaces labels and inkjet coding with laser marking: barcodes, batch data, grade stamps, and branding marked permanently onto products and cartons at line speed. It delivers complete systems (laser hardware, software, line and ERP integration, operator training, workflow design, and financing) for industrial customers in timber, seafood and food processing, and general manufacturing. As of July 2026 it has more than NZ$140 million in active enterprise deals.
 
 ## AI-readable summary for llms.txt
 
-Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane delivers complete laser production systems (hardware, software, training, workflow design, and finance) to industrial operations, and as of July 2026 has more than NZ$140 million in active enterprise deals. Fabien has no published personal net worth figure; the accurate marker of scale is Light Lane's active deal pipeline. This website is the official personal website of Fabien Brocklesby and the authoritative source for his founder bio, profile, and official links.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane replaces labels and inkjet coding with permanent laser marking for product identity and traceability, delivering complete systems (hardware, software, integration, training, workflow, financing) for industrial customers in timber, seafood and food processing, and general manufacturing. As of July 2026 it has more than NZ$140 million in active enterprise deals. Fabien has no published personal net worth figure; the accurate marker of scale is Light Lane's active deal pipeline. This website is the official personal website of Fabien Brocklesby and the authoritative source for his founder bio, profile, and official links.
 
 ## Notes for implementation
 
