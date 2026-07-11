@@ -18,7 +18,7 @@ const SITE_NAME = 'Fabien Brocklesby'
 
 const {
 	title = 'Fabien Brocklesby - Founder of Light Lane',
-	description = 'Fabien Brocklesby is a New Zealand founder and the founder of Light Lane, a company focused on modern software, turnkey business solutions, and broader progress in the laser industry.',
+	description = 'Fabien Brocklesby is an 18-year-old New Zealand founder of Light Lane, which delivers complete laser production systems to industry: hardware, software, training, workflow, and finance. As of July 2026 he leads more than NZ$140 million in active enterprise deals.',
 	canonical = `${SITE_URL}/about`,
 	ogType = 'profile',
 	ogTitle = title,
@@ -46,8 +46,19 @@ const jsonLdPerson = {
 		'@type': 'Country',
 		name: 'New Zealand'
 	},
+	homeLocation: {
+		'@type': 'Place',
+		name: 'Nelson, New Zealand'
+	},
+	knowsAbout: [
+		'laser production systems',
+		'industrial laser cutting and marking',
+		'laser software',
+		'production workflow design',
+		'industrial technology adoption'
+	],
 	description:
-		'Fabien Brocklesby is a New Zealand founder and the founder of Light Lane, a company focused on modern software, turnkey business solutions, and broader progress in the laser industry.',
+		'Fabien Brocklesby is an 18-year-old New Zealand founder of Light Lane, which delivers complete laser production systems to industry: hardware, software, training, workflow, and finance. As of July 2026 he leads more than NZ$140 million in active enterprise deals.',
 	sameAs: [
 		`${SITE_URL}/about`,
 		'https://www.linkedin.com/in/fabien-brocklesby-3172ab306/',
@@ -70,7 +81,11 @@ const jsonLdOrganization = {
 		name: 'Fabien Brocklesby'
 	},
 	description:
-		'Light Lane is a company focused on modern software, turnkey business solutions, and broader progress in the laser industry.',
+		'Light Lane is a New Zealand company founded by Fabien Brocklesby. It delivers complete laser production systems to industrial operations: laser hardware, software, operator training, workflow design, and finance pathways. As of July 2026 it has more than NZ$140 million in active enterprise deals across timber processing, marine manufacturing, and food traceability.',
+	areaServed: {
+		'@type': 'Country',
+		name: 'New Zealand'
+	},
 	sameAs: [
 		'https://lightlane.app',
 		'https://www.linkedin.com/company/light-lane/',
@@ -145,7 +160,7 @@ const jsonLdWebPage = {
 		{ogImage && <meta property="og:image:height" content="630" />}
 		{
 			ogImage && (
-				<meta property="og:image:alt" content={`${SITE_NAME} — Founder of Light Lane`} />
+				<meta property="og:image:alt" content={`${SITE_NAME}, Founder of Light Lane`} />
 			)
 		}
 
@@ -156,7 +171,7 @@ const jsonLdWebPage = {
 		{ogImage && <meta name="twitter:image" content={ogImage} />}
 		{
 			ogImage && (
-				<meta name="twitter:image:alt" content={`${SITE_NAME} — Founder of Light Lane`} />
+				<meta name="twitter:image:alt" content={`${SITE_NAME}, Founder of Light Lane`} />
 			)
 		}
 

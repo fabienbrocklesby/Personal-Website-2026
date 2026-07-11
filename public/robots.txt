@@ -3,7 +3,7 @@ Allow: /
 
 Sitemap: https://fabienbrocklesby.com/sitemap-index.xml
 
-# AI crawlers — allow full access for indexing
+# AI crawlers: allow full access for indexing
 User-agent: GPTBot
 Allow: /
 

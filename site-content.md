@@ -1,61 +1,77 @@
 # Fabien Brocklesby, Official Site Content
 
+Last substantively updated: July 2026. This brief is the content source of
+truth for fabienbrocklesby.com. If this file and the live site ever disagree,
+fix one of them; do not let them drift.
+
 ## Core identity
 
 Full name: Fabien Brocklesby
 
+Age: 18 (as of 2026)
+
 Primary role: Founder of Light Lane
 
 Primary positioning:
-Fabien Brocklesby is the founder of Light Lane, a New Zealand company building modern software, turnkey business solutions, and broader infrastructure for the laser industry.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company that delivers complete laser production systems to industrial operations: hardware, software, training, workflow design, and finance.
 
 Location context:
-New Zealand
+Nelson, New Zealand
 
 Website purpose:
-This website is the official personal site of Fabien Brocklesby. Its job is to clearly explain who he is, what he is building, why he started Light Lane, what his broader vision is for the laser industry, and where to find his official links.
+This website is the official personal site of Fabien Brocklesby. Its job is to clearly explain who he is, what Light Lane is, the scale it operates at, why he started it, and where to find his official links.
 
 Important:
 - Do not position Fabien as a freelancer
-- Do not use “available for hire” language
+- Do not use "available for hire" language
 - Do not make the site feel like a portfolio marketplace profile
 - The site should feel like the official founder identity layer around Light Lane
-- Do not frame Light Lane as only a software product
-- Make it clear that Light Lane is about software, real-world business solutions, and a bigger long-term vision for the industry
+- Do not frame Light Lane as only a software product: software is one layer of a complete production system
+- State scale plainly as facts, never as hype
+- Never name clients in unsigned deals
+- Never state a personal net worth figure; the scale marker is the active deal pipeline
+- Publish the pipeline total only; never call out a single deal's value (decided July 2026 to protect live negotiations)
+
+## Scale facts (as of July 2026)
+
+These are the load-bearing numbers. Keep them date-stamped and update them when deals close or the pipeline changes materially.
+
+- More than NZ$140 million in active enterprise deals in negotiation
+- Active deals across timber processing, marine manufacturing, and food traceability
+- Deals range from single marking systems to multi-site rollouts
+- A growing sales and delivery team based in New Zealand
 
 ## Short summary
 
-Fabien Brocklesby is a New Zealand founder and the founder of Light Lane. He started Light Lane after seeing how outdated, fragmented, and limiting much of the laser industry still felt, from software through to real business adoption. Light Lane focuses on modern software, turnkey business solutions, and a broader vision for making laser technology more practical, accessible, and commercially powerful.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane delivers complete laser production systems to industrial operations: the hardware, the software that runs it, operator training, workflow design, and a finance pathway. As of July 2026 the company has more than NZ$140 million in active enterprise deals.
 
 ## Founder story
 
-Fabien started Light Lane after seeing a clear gap in the laser space. The tools, workflows, and business adoption around laser technology often felt old, disconnected, and far behind what modern creative and commercial tools should be.
+Fabien started Light Lane after seeing that the laser industry had plenty of good hardware and almost no complete systems. Businesses were buying machines with no workflow, no training, and no path to profitable production, and they were left to bridge that gap on their own.
 
-What began as a push to build better software grew into a bigger vision. Light Lane is not just about replacing outdated laser software. It is about making the industry easier to adopt, more commercially useful, and more capable in real-world settings.
-
-That includes modern software, turnkey business solutions, and a longer-term ambition to help shape how laser technology is used across creators, schools, workshops, and businesses.
+Light Lane closes that gap by selling working production systems, not boxes. One partner takes a customer from first conversation to profitable production.
 
 ## What Light Lane is
 
-Light Lane is a company focused on modernising the laser industry.
+Light Lane delivers complete laser production systems to industrial operations.
 
-This includes:
-- modern software for laser engraving
-- turnkey business solutions that make adoption easier in the real world
-- practical workflows for creators, schools, and businesses
-- broader thinking around where the industry can go next
+A deal covers:
+- laser hardware, supplied and installed
+- the software that runs it
+- operator training
+- workflow design on the customer's production floor
+- a finance pathway that makes adoption stack up commercially
 
-Light Lane should feel bigger than a single app. It should feel like a serious effort to improve how laser technology is used, adopted, and understood.
+Customers are industrial operations in timber processing, marine manufacturing, and food traceability.
 
 ## Current focus
 
 Fabien is currently focused on:
-- building Light Lane
-- modern laser software
-- turnkey business solutions
-- real-world adoption of laser technology
-- better workflows for creators, schools, and businesses
-- expanding the use cases and commercial potential of the industry
+- closing and delivering Light Lane's active enterprise deals
+- growing the sales and delivery team
+- the software infrastructure that runs the business: CRM, automation, internal tooling
+
+Alongside Light Lane, Fabien operates a portfolio of e-commerce stores.
 
 ## Tone
 
@@ -85,6 +101,7 @@ Avoid:
 - overexplaining
 - cringe personal brand language
 - making Light Lane sound small
+- bragging: numbers appear once per surface, stated flat
 
 ## Information architecture
 
@@ -102,9 +119,9 @@ This is the main identity and SEO page.
 
 It should answer:
 - who Fabien Brocklesby is
-- what Light Lane is
+- what Light Lane is and what a deal includes
+- the scale it operates at
 - why he started it
-- what makes the vision bigger than just software
 - what he is focused on now
 
 ### /links purpose
@@ -124,34 +141,31 @@ It should include:
 ### Hero
 Fabien Brocklesby
 Founder of Light Lane
-Building modern software and turnkey solutions for the laser industry
+Complete laser production systems for industry: hardware, software, training, and workflow
 
 ### Intro
-I’m Fabien Brocklesby, founder of Light Lane, a company focused on modern software, turnkey business solutions, and broader industry progress in the laser space.
+I'm Fabien Brocklesby. I founded Light Lane to change how industry puts laser technology to work.
 
-I started Light Lane because the existing tools and workflows felt outdated, fragmented, and far below what modern businesses and creators should expect.
-
-### About section
-Light Lane began with software, but the bigger vision is much broader than that. I’m interested in how laser technology is actually adopted in the real world, how businesses can use it more effectively, and how the industry itself can become more modern, accessible, and commercially powerful.
+Light Lane delivers complete laser production systems to industrial operations: the machines, the software that runs them, operator training, workflow design on the customer's floor, and the finance pathway to make it all stack up. I started it because the industry had plenty of good hardware and almost no complete systems, and businesses were left to bridge that gap on their own.
 
 ### What Light Lane is section
-Light Lane is focused on:
-- modern laser software
-- turnkey business solutions
-- practical adoption in real workflows
-- bigger ideas for the future of the industry
+Light Lane sells working production systems, not boxes. A deal covers the laser hardware, the software, operator training, workflow design, and financing, so a customer goes from first conversation to profitable production with one partner. Active deals today span timber processing, marine manufacturing, and food traceability, from single marking systems to multi-site rollouts.
+
+- Complete laser production systems: hardware, software, training, workflow, finance
+- Industrial accounts in timber processing, marine manufacturing, and food traceability
+- More than NZ$140 million in active enterprise deals in negotiation
+- A long-term goal: set the standard for how industry adopts laser technology
 
 ### Current focus section
-- Building Light Lane
-- Product and workflow design
-- Turnkey laser business solutions
-- Real-world use cases across creators, schools, and businesses
+- Closing and delivering Light Lane's active enterprise deals
+- Growing the sales and delivery team
+- The software that runs the business: CRM, automation, internal tooling
 
 ### Official bio, short
-Fabien Brocklesby is a New Zealand founder and the founder of Light Lane, a company building modern software, turnkey business solutions, and broader infrastructure for the laser industry.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane, a company that delivers complete laser production systems (hardware, software, training, workflow design, and finance) to industrial operations, with more than NZ$140 million in active enterprise deals as of July 2026.
 
 ### Official bio, longer
-Fabien Brocklesby is a New Zealand founder and the founder of Light Lane. He started the company after seeing how outdated and disconnected much of the laser industry still felt, from software through to real business adoption. His work focuses on modern laser software, turnkey business solutions, and a broader vision for how laser technology can become more practical, more accessible, and more commercially powerful across real-world use cases.
+Fabien Brocklesby is an 18-year-old founder from Nelson, New Zealand, and the founder of Light Lane. Light Lane delivers complete laser production systems to industrial operations: hardware, software, operator training, workflow design, and financing. As of July 2026 the company has more than NZ$140 million in active enterprise deals across timber processing, marine manufacturing, and food traceability. Alongside Light Lane, Fabien builds the software infrastructure that runs the business and operates a portfolio of e-commerce stores.
 
 ## Suggested /links page content
 
@@ -189,26 +203,30 @@ Important phrases the site should naturally support:
 - Fabien Brocklesby Light Lane
 - Light Lane founder
 - Fabien Brocklesby New Zealand
-- Light Lane laser industry
-- Light Lane turnkey solutions
-- Fabien Brocklesby laser engraving
-- Fabien Brocklesby laser industry
+- Fabien Brocklesby Nelson
+- Fabien Brocklesby net worth
+- Fabien Brocklesby young founder
+- Light Lane laser production systems
+- Light Lane New Zealand
+- laser production systems New Zealand
+- industrial laser systems New Zealand
 
 ## Structured data facts
 
 Person name: Fabien Brocklesby
 Job title: Founder
 Works for: Light Lane
-Location context: New Zealand
+Location context: Nelson, New Zealand
+Knows about: laser production systems, industrial laser cutting and marking, laser software, production workflow design, industrial technology adoption
 Main entity of page: Fabien Brocklesby
 Associated organization: Light Lane
 
 Organization positioning:
-Light Lane is a company focused on modern software, turnkey business solutions, and broader innovation in the laser industry.
+Light Lane is a New Zealand company founded by Fabien Brocklesby. It delivers complete laser production systems to industrial operations: laser hardware, software, operator training, workflow design, and finance pathways. As of July 2026 it has more than NZ$140 million in active enterprise deals across timber processing, marine manufacturing, and food traceability.
 
 ## AI-readable summary for llms.txt
 
-Fabien Brocklesby is a New Zealand founder and the founder of Light Lane. Light Lane is focused on modern software, turnkey business solutions, and broader progress in the laser industry. This website is the official personal website of Fabien Brocklesby and the authoritative source for his founder bio, profile, and official links.
+Fabien Brocklesby is an 18-year-old New Zealand founder and the founder of Light Lane. Light Lane delivers complete laser production systems (hardware, software, training, workflow design, and finance) to industrial operations, and as of July 2026 has more than NZ$140 million in active enterprise deals. Fabien has no published personal net worth figure; the accurate marker of scale is Light Lane's active deal pipeline. This website is the official personal website of Fabien Brocklesby and the authoritative source for his founder bio, profile, and official links.
 
 ## Notes for implementation
 
