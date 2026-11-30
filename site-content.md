@@ -23,6 +23,7 @@ This website is the official personal site of Fabien Brocklesby. Its job is to c
 
 Important:
 - Do not position Fabien as a freelancer
+- Do not mention e-commerce or dropshipping stores (no longer run; removed December 2026)
 - Do not use "available for hire" language
 - Do not make the site feel like a portfolio marketplace profile
 - The site should feel like the official founder identity layer around Light Lane
@@ -100,7 +101,6 @@ Fabien is currently focused on:
 - growing the sales and delivery team
 - the software platform and the systems that run the business
 
-Alongside Light Lane, Fabien operates a portfolio of e-commerce stores.
 
 ## Tone
 
@@ -157,7 +157,7 @@ It should answer:
 
 ### /biography purpose
 
-Encyclopedia-style page: lead, infobox (born, residence, occupation, known for, title, founded, years active, website), Early life and education, Software engineering career, Tail Tags and the origin of Light Lane, Light Lane, Personal life, numbered References, External links. Neutral third-person tone, every claim true and sourced where a source exists. Built in our own design, never imitating Wikipedia's branding.
+Encyclopedia-style page: lead, infobox (born, residence, occupation, known for, title, founded, years active, website), Early life and education, Software engineering career, Tail Tags and the origin of Light Lane, Light Lane, numbered References, External links. Neutral third-person tone, every claim true and sourced where a source exists. Built in our own design, never imitating Wikipedia's branding.
 
 ### /links purpose
 
