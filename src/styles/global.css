@@ -364,6 +364,11 @@ textarea {
   text-wrap: pretty;
 }
 
+.bio-more {
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+}
+
 /* --- Focus list --- */
 .focus-list {
   display: flex;
@@ -402,6 +407,140 @@ textarea {
 .industries .body-text strong {
   color: var(--color-text);
   font-weight: var(--weight-semibold);
+}
+
+/* =============================================================
+   Biography tab
+   ============================================================= */
+
+.bio-article .body-text + .body-text {
+  margin-top: var(--space-4);
+}
+
+.bio-article .intro-text strong {
+  font-weight: var(--weight-semibold);
+}
+
+.bio-heading {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-normal);
+  line-height: var(--leading-snug);
+  color: var(--color-text);
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+  text-wrap: balance;
+}
+
+.cite {
+  font-size: 0.7em;
+  line-height: 0;
+  margin-left: 1px;
+}
+
+.cite a {
+  color: var(--color-text-tertiary);
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease);
+}
+
+/* --- Infobox --- */
+.infobox {
+  margin-bottom: clamp(var(--space-8), 6vw, var(--space-10));
+  padding: var(--space-5) var(--space-6);
+  background: var(--color-surface-soft);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.infobox__title {
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text);
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.infobox__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.infobox__row {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: var(--space-4);
+  padding: var(--space-2) 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+.infobox__row + .infobox__row {
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.infobox__row dt {
+  color: var(--color-text-tertiary);
+  font-weight: var(--weight-medium);
+}
+
+.infobox__row dd {
+  color: var(--color-text);
+}
+
+.infobox__row a,
+.bio-link,
+.ref-list a {
+  color: var(--color-text);
+  text-decoration: underline;
+  text-decoration-color: var(--color-text-tertiary);
+  text-underline-offset: 0.15em;
+  transition: text-decoration-color var(--duration-fast) var(--ease);
+}
+
+/* --- References --- */
+.ref-list {
+  list-style: decimal;
+  padding-left: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ref-list li {
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+  color: var(--color-text-secondary);
+  scroll-margin-top: var(--space-8);
+}
+
+.ref-list li::marker {
+  color: var(--color-text-tertiary);
+}
+
+.ref-list li:target {
+  color: var(--color-text);
+}
+
+.bio-updated {
+  margin-top: var(--space-6);
+  font-size: var(--text-xs);
+  color: var(--color-text-tertiary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .cite a:hover {
+    color: var(--color-text);
+  }
+
+  .infobox__row a:hover,
+  .bio-link:hover,
+  .ref-list a:hover {
+    text-decoration-color: var(--color-text);
+  }
 }
 
 /* =============================================================
@@ -582,6 +721,7 @@ textarea {
 ::view-transition-group(site-nav),
 ::view-transition-group(site-footer),
 ::view-transition-group(tab-about),
+::view-transition-group(tab-biography),
 ::view-transition-group(tab-links) {
   animation-duration: 240ms;
   animation-timing-function: var(--ease);
@@ -626,6 +766,7 @@ html[data-is-routing="true"] .link-item {
   ::view-transition-group(site-nav),
   ::view-transition-group(site-footer),
   ::view-transition-group(tab-about),
+  ::view-transition-group(tab-biography),
   ::view-transition-group(tab-links),
   ::view-transition-old(page-main),
   ::view-transition-new(page-main),
@@ -691,8 +832,18 @@ html[data-is-routing="true"] .link-item {
     line-height: var(--leading-relaxed);
   }
 
-  .bio-text {
+  .bio-text,
+  .infobox {
     padding: var(--space-4) var(--space-5);
+  }
+
+  .infobox__row {
+    grid-template-columns: 6.5rem 1fr;
+    gap: var(--space-3);
+  }
+
+  .bio-heading {
+    font-size: var(--text-lg);
   }
 
   .link-item {

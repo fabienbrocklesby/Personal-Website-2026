@@ -1,0 +1,315 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import SiteNav from '../components/SiteNav.astro'
+
+// Update these when the pipeline changes materially or deals close.
+const UPDATED = 'December 2026'
+const PIPELINE = 'around NZ$150 million'
+
+const references = [
+	{
+		id: 'ref-linkedin',
+		title: 'Fabien Brocklesby',
+		publisher: 'LinkedIn',
+		url: 'https://www.linkedin.com/in/fabien-brocklesby-3172ab306/'
+	},
+	{
+		id: 'ref-lightlane',
+		title: 'Light Lane',
+		publisher: 'lightlane.app',
+		url: 'https://lightlane.app'
+	},
+	{
+		id: 'ref-lightlane-linkedin',
+		title: 'Light Lane',
+		publisher: 'LinkedIn',
+		url: 'https://www.linkedin.com/company/light-lane/'
+	},
+	{
+		id: 'ref-cs50',
+		title: 'CS50: Introduction to Computer Science',
+		publisher: 'Harvard University',
+		url: 'https://cs50.harvard.edu/'
+	}
+]
+
+const refNumber = (id: string) => references.findIndex((r) => r.id === id) + 1
+---
+
+<BaseLayout
+	title="Fabien Brocklesby - Biography"
+	description={`Biography of Fabien Brocklesby (born 2007), New Zealand entrepreneur and software engineer, founder and CEO of Light Lane. Writing code since age six, Brocklesby turned a pet tag business into an industrial laser marking company with ${PIPELINE} in open pipeline as of ${UPDATED}.`}
+	canonical="https://fabienbrocklesby.com/biography"
+	ogType="profile"
+>
+	<div class="page">
+		<div class="container page-content">
+			<!-- =========================================================
+           Site Header
+           ========================================================= -->
+			<header
+				class="site-header"
+				itemscope
+				itemtype="https://schema.org/Person"
+				transition:name="site-header"
+				transition:persist
+			>
+				<meta itemprop="name" content="Fabien Brocklesby" />
+				<meta itemprop="jobTitle" content="Founder" />
+				<meta itemprop="url" content="https://fabienbrocklesby.com" />
+
+				<span class="site-header__eyebrow">Official Site</span>
+
+				<h1 class="site-header__name" itemprop="name">Fabien Brocklesby</h1>
+
+				<p class="site-header__role">
+					Founder of
+					<a
+						href="https://lightlane.app"
+						rel="noopener noreferrer"
+						target="_blank"
+						itemprop="worksFor"
+						itemscope
+						itemtype="https://schema.org/Organization"
+					>
+						<span itemprop="name">Light Lane</span>
+					</a>
+				</p>
+
+				<p class="site-header__tagline">
+					Replacing labels and inkjet with laser marking, straight onto the product
+				</p>
+
+				<p
+					class="site-header__meta"
+					itemprop="nationality"
+					itemscope
+					itemtype="https://schema.org/Country"
+				>
+					<span itemprop="name">New Zealand</span>
+				</p>
+			</header>
+
+			<!-- Navigation -->
+			<SiteNav activePage="biography" />
+
+			<!-- =========================================================
+           Page content
+           ========================================================= -->
+			<main id="main-content" class="page-main" transition:name="page-main">
+				<article class="bio-article" aria-label="Biography of Fabien Brocklesby">
+					<!-- Lead -->
+					<section class="section" aria-label="Summary">
+						<p class="intro-text">
+							<strong>Fabien Brocklesby</strong> (born 2007) is a New Zealand entrepreneur and
+							software engineer, and the founder and chief executive of Light Lane, a company
+							that replaces inkjet coding and printed labels with permanent laser marking for
+							industrial traceability.
+						</p>
+						<p class="body-text intro-body">
+							Brocklesby has been writing code since the age of six and started a professional
+							software career at 16. Light Lane grew out of a pet tag business: the laser software
+							Brocklesby wrote to make the tags became a product, then the foundation for complete
+							industrial marking systems. Light Lane works across timber, seafood and food
+							processing, marine and heavy engineering, and logistics, and as of {UPDATED} reports
+							{PIPELINE} in open pipeline.
+						</p>
+					</section>
+
+					<!-- Infobox -->
+					<aside class="infobox" aria-label="Fabien Brocklesby at a glance">
+						<p class="infobox__title">Fabien Brocklesby</p>
+						<dl class="infobox__list">
+							<div class="infobox__row">
+								<dt>Born</dt>
+								<dd>2007<br />Swansea, Wales</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Residence</dt>
+								<dd>Christchurch, New Zealand</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Occupation</dt>
+								<dd>Entrepreneur, software engineer</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Known for</dt>
+								<dd>Founding Light Lane</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Title</dt>
+								<dd>
+									Founder and CEO,
+									<a href="https://lightlane.app" rel="noopener noreferrer" target="_blank"
+										>Light Lane</a
+									>
+								</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Founded</dt>
+								<dd>Light Lane, August 2025</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Years active</dt>
+								<dd>2024 to present</dd>
+							</div>
+							<div class="infobox__row">
+								<dt>Website</dt>
+								<dd><a href="/about">fabienbrocklesby.com</a></dd>
+							</div>
+						</dl>
+					</aside>
+
+					<!-- Early life and education -->
+					<section class="section" aria-labelledby="early-life">
+						<h2 class="bio-heading" id="early-life">Early life and education</h2>
+						<p class="body-text">
+							Brocklesby was born in 2007 in Swansea, Wales, and began writing code at the age of
+							six: websites first, then C, then games.<sup class="cite"
+								><a href="#ref-linkedin">[{refNumber('ref-linkedin')}]</a></sup
+							> Brocklesby moved to New Zealand at 11, living first in Tauranga and then, from the
+							age of 12, in Nelson.
+						</p>
+						<p class="body-text">
+							In 2022, at 14, Brocklesby completed Harvard University's CS50 computer science
+							course remotely through Crimson Global Academy, earning its certificate, by which
+							point Brocklesby had already been programming for eight years.<sup class="cite"
+								><a href="#ref-linkedin">[{refNumber('ref-linkedin')}]</a></sup
+							><sup class="cite"><a href="#ref-cs50">[{refNumber('ref-cs50')}]</a></sup>
+						</p>
+					</section>
+
+					<!-- Software engineering career -->
+					<section class="section" aria-labelledby="engineering">
+						<h2 class="bio-heading" id="engineering">Software engineering career</h2>
+						<p class="body-text">
+							Brocklesby's first industry role came in February 2024, at 16, as an intern junior
+							developer at Genia, building software used across the New Zealand timber industry.
+							The internship led to a contract engineering role in 2025 on Genia's major
+							applications: customer-facing tools for businesses buying timber in volume, and the
+							internal systems the business runs on day to day.<sup class="cite"
+								><a href="#ref-linkedin">[{refNumber('ref-linkedin')}]</a></sup
+							>
+						</p>
+						<p class="body-text">
+							From mid-2024 Brocklesby also worked as a freelance full-stack engineer for New
+							Zealand businesses, shipping websites, web applications, and internal tools. From
+							November 2024 to December 2025 Brocklesby was a full-stack engineer at Orange Dog,
+							and technical lead on several of the largest client projects the team delivered.<sup
+								class="cite"><a href="#ref-linkedin">[{refNumber('ref-linkedin')}]</a></sup
+							>
+						</p>
+					</section>
+
+					<!-- Tail Tags and the origin of Light Lane -->
+					<section class="section" aria-labelledby="tail-tags">
+						<h2 class="bio-heading" id="tail-tags">Tail Tags and the origin of Light Lane</h2>
+						<p class="body-text">
+							Alongside that work, Brocklesby started Tail Tags, a smart pet tag business. Each tag
+							linked to an online profile for the pet: scanning it showed the pet's details and let
+							the finder contact the owner, and owners could keep the pet's location up to date.
+						</p>
+						<p class="body-text">
+							Making the tags needed a laser, so Brocklesby bought a small diode laser engraver and
+							found the software available to run it poor. Brocklesby wrote a replacement, realised
+							other laser owners had the same problem, and released it as a product. That software
+							was the start of Light Lane, founded in August 2025.<sup class="cite"
+								><a href="#ref-linkedin">[{refNumber('ref-linkedin')}]</a></sup
+							>
+						</p>
+					</section>
+
+					<!-- Light Lane -->
+					<section class="section" aria-labelledby="light-lane">
+						<h2 class="bio-heading" id="light-lane">Light Lane</h2>
+						<p class="body-text">
+							In December 2025 Brocklesby left full-time employment to run Light Lane, having
+							wanted to build a business since the age of six. Software alone was a small market,
+							but writing it had meant learning to drive laser controllers directly, and that let
+							Light Lane design laser systems of its own. Its first systems were built for
+							marketing companies engraving metal business cards. Brocklesby then saw that the
+							same technology could replace inkjet coders and printed labels in industrial
+							traceability, and turned the company toward it.
+						</p>
+						<p class="body-text">
+							Light Lane now delivers complete marking and traceability systems. It specifies every
+							system itself and has it built to that specification, writes the software that
+							drives it in house, integrates it with the customer's ERP or MES, and handles
+							installation, operator training, workflow design, and financing.<sup class="cite"
+								><a href="#ref-lightlane">[{refNumber('ref-lightlane')}]</a></sup
+							><sup class="cite"
+								><a href="#ref-lightlane-linkedin">[{refNumber('ref-lightlane-linkedin')}]</a></sup
+							> Its work spans timber and sawmilling, seafood and meat processing, marine and heavy
+							engineering, and logistics, with projects ranging from a single marking cell to
+							multi-site rollouts. As of {UPDATED}, Light Lane reports {PIPELINE} in open pipeline
+							across more than 30 opportunities.
+						</p>
+					</section>
+
+					<!-- Personal life -->
+					<section class="section" aria-labelledby="personal-life">
+						<h2 class="bio-heading" id="personal-life">Personal life</h2>
+						<p class="body-text">
+							Brocklesby lives in Christchurch and, alongside Light Lane, runs a portfolio of
+							e-commerce stores.
+						</p>
+					</section>
+
+					<!-- References -->
+					<section class="section" aria-labelledby="references">
+						<h2 class="bio-heading" id="references">References</h2>
+						<ol class="ref-list">
+							{
+								references.map((ref) => (
+									<li id={ref.id}>
+										<a href={ref.url} rel="noopener noreferrer" target="_blank">"{ref.title}"</a>. <em>{ref.publisher}</em>. Retrieved {UPDATED}.
+									</li>
+								))
+							}
+						</ol>
+					</section>
+
+					<!-- External links -->
+					<section class="section" aria-labelledby="external-links">
+						<h2 class="bio-heading" id="external-links">External links</h2>
+						<ul class="focus-list">
+							<li><a class="bio-link" href="/about">Official website</a></li>
+							<li>
+								<a class="bio-link" href="https://lightlane.app" rel="noopener noreferrer" target="_blank"
+									>Light Lane</a
+								>
+							</li>
+							<li>
+								<a
+									class="bio-link"
+									href="https://www.linkedin.com/in/fabien-brocklesby-3172ab306/"
+									rel="noopener noreferrer"
+									target="_blank">Fabien Brocklesby on LinkedIn</a
+								>
+							</li>
+							<li>
+								<a
+									class="bio-link"
+									href="https://github.com/fabienbrocklesby"
+									rel="noopener noreferrer"
+									target="_blank">Fabien Brocklesby on GitHub</a
+								>
+							</li>
+						</ul>
+						<p class="bio-updated">Last updated {UPDATED}.</p>
+					</section>
+				</article>
+			</main>
+
+			<!-- Footer -->
+			<footer class="site-footer" transition:name="site-footer" transition:persist>
+				<div class="site-footer__inner">
+					<p class="site-footer__copy">&copy; 2026 Fabien Brocklesby</p>
+					<p class="site-footer__note">
+						The official personal website of Fabien Brocklesby
+					</p>
+				</div>
+			</footer>
+		</div>
+	</div>
+</BaseLayout>

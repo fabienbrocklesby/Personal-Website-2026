@@ -1,8 +1,8 @@
 ---
-// SiteNav.astro - Tab-style navigation linking /about and /links
+// SiteNav.astro - Tab-style navigation linking /about, /biography and /links
 
 interface Props {
-	activePage: 'about' | 'links'
+	activePage: 'about' | 'biography' | 'links'
 }
 
 const { activePage } = Astro.props
@@ -17,6 +17,14 @@ const { activePage } = Astro.props
 			aria-current={activePage === 'about' ? 'page' : undefined}
 		>
 			About
+		</a>
+		<a
+			href="/biography"
+			class="tab-link"
+			transition:name="tab-biography"
+			aria-current={activePage === 'biography' ? 'page' : undefined}
+		>
+			Biography
 		</a>
 		<a
 			href="/links"

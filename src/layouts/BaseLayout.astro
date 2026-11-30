@@ -18,7 +18,7 @@ const SITE_NAME = 'Fabien Brocklesby'
 
 const {
 	title = 'Fabien Brocklesby - Founder of Light Lane',
-	description = 'Fabien Brocklesby is an 18-year-old New Zealand founder of Light Lane, which replaces labels and inkjet coding with permanent laser marking for product identity and traceability across timber, seafood, and manufacturing. More than NZ$150 million in active enterprise deals as of September 2026.',
+	description = 'Fabien Brocklesby is an 18-year-old New Zealand founder of Light Lane, which replaces labels and inkjet coding with permanent laser marking for product identity and traceability across timber, seafood, and manufacturing. Around NZ$150 million in open pipeline as of December 2026.',
 	canonical = `${SITE_URL}/about`,
 	ogType = 'profile',
 	ogTitle = title,
@@ -35,7 +35,16 @@ const jsonLdPerson = {
 	givenName: 'Fabien',
 	familyName: 'Brocklesby',
 	url: `${SITE_URL}/about`,
-	jobTitle: 'Founder',
+	jobTitle: 'Founder and CEO',
+	birthDate: '2007',
+	birthPlace: {
+		'@type': 'Place',
+		name: 'Swansea, Wales'
+	},
+	hasOccupation: [
+		{ '@type': 'Occupation', name: 'Entrepreneur' },
+		{ '@type': 'Occupation', name: 'Software engineer' }
+	],
 	worksFor: {
 		'@type': 'Organization',
 		'@id': 'https://lightlane.app/#organization',
@@ -48,7 +57,7 @@ const jsonLdPerson = {
 	},
 	homeLocation: {
 		'@type': 'Place',
-		name: 'Nelson, New Zealand'
+		name: 'Christchurch, New Zealand'
 	},
 	knowsAbout: [
 		'industrial laser marking and coding',
@@ -59,9 +68,10 @@ const jsonLdPerson = {
 		'GS1 2D barcodes'
 	],
 	description:
-		'Fabien Brocklesby is an 18-year-old New Zealand founder of Light Lane, which replaces labels and inkjet coding with permanent laser marking for product identity and traceability across timber, seafood, and manufacturing. More than NZ$150 million in active enterprise deals as of September 2026.',
+		'Fabien Brocklesby (born 2007) is a New Zealand entrepreneur and software engineer, and the founder and CEO of Light Lane, which replaces labels and inkjet coding with permanent laser marking for product identity and traceability across timber, seafood, and manufacturing. Writing code since age six, Brocklesby built Light Lane out of a pet tag business. Around NZ$150 million in open pipeline as of December 2026.',
 	sameAs: [
 		`${SITE_URL}/about`,
+		`${SITE_URL}/biography`,
 		'https://www.linkedin.com/in/fabien-brocklesby-3172ab306/',
 		'https://instagram.com/fabienbrocklesby',
 		'https://github.com/fabienbrocklesby',
@@ -76,13 +86,14 @@ const jsonLdOrganization = {
 	'@id': 'https://lightlane.app/#organization',
 	name: 'Light Lane',
 	url: 'https://lightlane.app',
+	foundingDate: '2025-08',
 	founder: {
 		'@type': 'Person',
 		'@id': `${SITE_URL}/#person`,
 		name: 'Fabien Brocklesby'
 	},
 	description:
-		'Light Lane is a New Zealand company founded by Fabien Brocklesby. It replaces labels and inkjet coding with laser marking: barcodes, batch data, grade stamps, and branding marked permanently onto products and cartons at line speed. It delivers complete systems (laser hardware, software, line and ERP integration, operator training, workflow design, and financing) for industrial customers in timber, seafood and food processing, and general manufacturing. As of September 2026 it has more than NZ$150 million in active enterprise deals.',
+		'Light Lane is a New Zealand company founded by Fabien Brocklesby. It replaces labels and inkjet coding with laser marking: barcodes, batch data, grade stamps, and branding marked permanently onto products and cartons at line speed. It delivers complete systems (laser hardware, software, line and ERP integration, operator training, workflow design, and financing) for industrial customers in timber, seafood and food processing, and general manufacturing. As of December 2026 it has around NZ$150 million in open pipeline.',
 	areaServed: {
 		'@type': 'Country',
 		name: 'New Zealand'
@@ -201,7 +212,7 @@ const jsonLdWebPage = {
 
 		<!-- Navigation direction detection for directional slide transitions -->
 		<script>
-			const PAGE_ORDER = ['/about', '/links']
+			const PAGE_ORDER = ['/about', '/biography', '/links']
 			const norm = (p: string) => p.replace(/\/$/, '') || '/'
 
 			document.addEventListener('astro:before-preparation', (ev) => {
