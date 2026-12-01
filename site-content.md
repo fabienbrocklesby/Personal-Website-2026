@@ -231,7 +231,7 @@ Official links, contact details, and the best places to find my work.
 4. Email Fabien - mailto:fabien@lightlane.app
 
 ### Official profiles (secondary)
-5. Fabien on LinkedIn - https://www.linkedin.com/in/fabien-brocklesby-3172ab306/
+5. Fabien on LinkedIn - https://www.linkedin.com/in/fabien-brocklesby/
 6. Fabien on Instagram - https://instagram.com/fabienbrocklesby
 7. Light Lane on Instagram - https://instagram.com/lightlane.app
 8. Light Lane on LinkedIn - https://www.linkedin.com/company/light-lane/

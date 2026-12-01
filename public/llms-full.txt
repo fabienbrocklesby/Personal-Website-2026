@@ -181,7 +181,7 @@ customer from first conversation to profitable production.
 - Company website: https://lightlane.app
 - Book a meeting: https://lightlane.app/business/book-demo
 - Email: fabien@lightlane.app
-- Fabien on LinkedIn: https://www.linkedin.com/in/fabien-brocklesby-3172ab306/
+- Fabien on LinkedIn: https://www.linkedin.com/in/fabien-brocklesby/
 - Fabien on Instagram: https://instagram.com/fabienbrocklesby
 - Light Lane on Instagram: https://instagram.com/lightlane.app
 - Light Lane on LinkedIn: https://www.linkedin.com/company/light-lane/
@@ -192,7 +192,7 @@ customer from first conversation to profitable production.
 | Entity                  | Relationship                  | URL                                                        |
 |-------------------------|-------------------------------|------------------------------------------------------------|
 | Light Lane              | Founded by Fabien             | https://lightlane.app                                      |
-| Fabien on LinkedIn      | Personal professional profile | https://www.linkedin.com/in/fabien-brocklesby-3172ab306/   |
+| Fabien on LinkedIn      | Personal professional profile | https://www.linkedin.com/in/fabien-brocklesby/   |
 | Fabien on Instagram     | Personal social profile       | https://instagram.com/fabienbrocklesby                     |
 | Light Lane on Instagram | Company social profile        | https://instagram.com/lightlane.app                        |
 | Light Lane on LinkedIn  | Company professional profile  | https://www.linkedin.com/company/light-lane/               |
