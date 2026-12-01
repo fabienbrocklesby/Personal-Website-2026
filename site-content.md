@@ -236,6 +236,7 @@ Official links, contact details, and the best places to find my work.
 7. Light Lane on Instagram - https://instagram.com/lightlane.app
 8. Light Lane on LinkedIn - https://www.linkedin.com/company/light-lane/
 9. GitHub - https://github.com/fabienbrocklesby
+10. EverybodyWiki: biography - https://en.everybodywiki.com/Fabien_Brocklesby (added 2026-12-01 so Google finds the wiki page; can come off once it is indexed. Keep it off /biography to avoid circular sourcing.)
 
 ## Contact
 
