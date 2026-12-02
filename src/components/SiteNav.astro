@@ -11,7 +11,7 @@ const { activePage } = Astro.props
 <nav class="site-nav" aria-label="Site navigation" transition:name="site-nav">
 	<div class="tabs-list">
 		<a
-			href="/about"
+			href="/about/"
 			class="tab-link"
 			transition:name="tab-about"
 			aria-current={activePage === 'about' ? 'page' : undefined}
@@ -19,7 +19,7 @@ const { activePage } = Astro.props
 			About
 		</a>
 		<a
-			href="/biography"
+			href="/biography/"
 			class="tab-link"
 			transition:name="tab-biography"
 			aria-current={activePage === 'biography' ? 'page' : undefined}
@@ -27,7 +27,7 @@ const { activePage } = Astro.props
 			Biography
 		</a>
 		<a
-			href="/links"
+			href="/links/"
 			class="tab-link"
 			transition:name="tab-links"
 			aria-current={activePage === 'links' ? 'page' : undefined}

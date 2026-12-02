@@ -5,4 +5,4 @@
 https://www.fabienbrocklesby.com/* https://fabienbrocklesby.com/:splat 301
 
 # Root → /about (canonical identity page)
-/ /about 301
+/ /about/ 301
